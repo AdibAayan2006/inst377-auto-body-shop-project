@@ -1,0 +1,88 @@
+/* Main background color. */
+body {
+
+  background-color: lightskyblue;
+
+}
+
+h2 {
+
+  font-size: 28px;
+  font-family: Segoe UI;
+
+}
+
+p {
+
+  font-family: Segoe UI;
+
+}
+
+/* Background and text type for the header and footer. */
+.bar {
+
+  text-align: center;
+  background-color: red;
+  color: white;
+  padding: 3px;
+  border-radius: 15px;
+  font-family: cursive;
+
+}
+
+/* Background color for the navigation menu. */
+#main-nav {
+
+  background-color: coral;
+  text-align: center;
+
+}
+
+#main-nav li {
+
+  display: inline-block;
+  position: relative;
+  padding: 10px;
+
+}
+
+/* Change the background of the navigation menu botton if the mouse is 
+   hovering over the button. */
+#main-nav li:hover {
+
+  background-color: wheat;
+  color: white;
+
+}
+
+/* Context Box */
+.content-box {
+
+  background-color: lightcyan;
+  color: black;
+  border: 3px solid black;
+  padding: 5px;
+  border-radius: 15px;
+  margin: 5px;
+  width: 60%;
+  margin-right: 3px;
+
+}
+
+/* Content Area */
+#content-area {
+
+  width: 100%;
+  float: left;
+
+}
+
+/* Main box around the main elements */
+#main-container {
+
+  border-radius: 15px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 2px;
+
+}

@@ -1,6 +1,8 @@
 /* Main background color. */
 body {
+  
   background-color: lightskyblue;
+
 }
 
 h2 {
@@ -40,6 +42,7 @@ p {
 
 /* CSS styling for the button.  Custom made by Famera */
 .button-73 {
+
   appearance: none;
   background-color: cyan;
   border-radius: 40em;
@@ -63,23 +66,32 @@ p {
   user-select: none;
   -webkit-user-select: none;
   touch-action: manipulation;
+
 }
 
 .button-73:hover {
+
   background-color: lightgreen;
   box-shadow: #1abb65 0 -6px 8px inset;
   transform: scale(1.125);
+
 }
 
 .button-73:active {
+
   transform: scale(1.025);
+
 }
 
 @media (min-width: 700px) {
+
   .button-73 {
+
     font-size: 1.5rem;
     padding: .75rem 2rem;
+
   }
+
 }
 
 /* Background color for the navigation menu. */
@@ -124,8 +136,10 @@ p {
 
 /* Content Area */
 #content-area {
+
   width: 100%;
   float: center;
+
 }
 
 /* Contact Box Styling */
