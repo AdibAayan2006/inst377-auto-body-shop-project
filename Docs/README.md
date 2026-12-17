@@ -1,2 +1,14 @@
-# inst377-auto-body-shop-project
-NST377 group project for an auto body shop finder using public APIs
+# INST377-auto-body-shop-project
+
+### Website Name: Auto Body Shop Finder.
+
+The purpose for our project is to allow car owners and enthusiest to find 
+auto body shop in their area or find a highly rated auto body shop elsewhere
+in the United State.
+
+We also make sure that the UI and navigation is easy to understand for our 
+users.
+
+Our targeted browser is IOS.
+
+### Link to the developer manual:
