@@ -12,3 +12,5 @@ users.
 Our targeted browser is IOS.
 
 ### Link to the developer manual:
+
+https://github.com/AdibAayan2006/inst377-auto-body-shop-project/blob/main/vercel.json
