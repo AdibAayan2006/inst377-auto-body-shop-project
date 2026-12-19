@@ -110,7 +110,7 @@ app.get("/api/health", (req, res) => {
 });
 
 app.get("*", (req, res) => {
-  res.sendFile(path.join(__dirname, "public", "index.html"));
+  res.sendFile(path.join(__dirname, "public", "home_page.html"));
 });
 
 const PORT = process.env.PORT || 3000;
