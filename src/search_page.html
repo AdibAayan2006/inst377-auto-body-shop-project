@@ -4,6 +4,7 @@
 
     <title> Auto Body Shop Finder - Search Page </title>
     <link rel="stylesheet" href="search_page.css">
+    <script src="app.js" defer></script>
     
 </head>
 
@@ -77,13 +78,65 @@
 
             </div>
 
+            <!-- Search Form Box -->
             <div class="content-box">
 
-                <h3 style = "text-align: center;">
+                <h3 style="text-align: center;">
 
-                    Enter a Zip Code or 2-letter State Code to Get Started!
-                    
+                    Enter a ZIP Code or City &amp; State to Get Started!
+
                 </h3>
+
+                <form id="search-form">
+
+                    <input type="text" id="zip-input" 
+                    placeholder="ZIP Code (e.g. 20601)" maxlength="5">
+
+                    <input type="text" id="city-input" 
+                    placeholder="City (e.g. Waldorf)">
+
+                    <input type="text" id="state-input" 
+                    placeholder="State (e.g. MD)" maxlength="2">
+
+                    <button type="submit" class="button-73">Search</button>
+
+                </form>
+
+            </div>
+
+            <!-- Search Results Box -->
+            <div class="content-box">
+
+                <h3 style="text-align: center;">
+
+                    Search Results
+                
+                </h3>
+
+                <div id="results">
+                    
+                    <p style="text-align: center;">
+
+                        Results will appear here after you search.
+                    
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Saved Favorites / Recommendations Box -->
+            <div class="content-box">
+                
+                <h2 style="text-align: center;">
+                    
+                    Saved Favorites &amp; Recommendations
+                
+                </h2>
+
+                <div id="favorites">
+
+                </div>
 
             </div>
             
