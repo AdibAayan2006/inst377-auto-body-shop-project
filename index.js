@@ -12,7 +12,7 @@ app.use(express.static(path.join(__dirname, "public")));
 // Initialize Supabase Client
 const supabaseUrl = process.env.SUPABASE_URL;
 const supabaseKey = process.env.SUPABASE_KEY;
-const supabase = supabaseClient.createClient(supabaseUrl, supabaseKey);
+const supabase = createClient(supabaseUrl, supabaseKey);
 
 const AUTO_BODY_API_BASE = "https://autobodyshopnear.com/api/v1/public";
 
