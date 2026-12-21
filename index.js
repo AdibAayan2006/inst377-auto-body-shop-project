@@ -9,12 +9,10 @@ const app = express();
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
 
-// Prevent top-level crash if env vars are missing
+// Initialize Supabase Client
 const supabaseUrl = process.env.SUPABASE_URL;
 const supabaseKey = process.env.SUPABASE_KEY;
-const supabase = (supabaseUrl && supabaseKey)
-  ? createClient(supabaseUrl, supabaseKey)
-  : null;
+const supabase = supabaseClient.createClient(supabaseUrl, supabaseKey);
 
 const AUTO_BODY_API_BASE = "https://autobodyshopnear.com/api/v1/public";
 
@@ -42,6 +40,7 @@ app.get("/api/shops", async (req, res) => {
         url += `&state=${encodeURIComponent(state.toUpperCase())}`;
 
       }
+      
     } else {
 
       return res.status(400).json({
@@ -169,7 +168,7 @@ app.get("/api/health", (req, res) => {
 app.get("*", (req, res) => {
 
   res.redirect("/home_page.html");
-  
+
 });
 
 const PORT = process.env.PORT || 3000;
